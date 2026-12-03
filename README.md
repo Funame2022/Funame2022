@@ -23,8 +23,8 @@
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> ABOUT ME
 
 ```yaml
-name: YOUR_NAME
-role: Aspiring Full Stack Developer
+name: Funame Nguyen
+role: Newbie of code
 location: Vietnam 🇻🇳
 interests:
   - Web Development
@@ -36,9 +36,6 @@ currently_learning:
   - HTML
   - CSS
   - JavaScript
-  - ReactJS
-  - PHP
-  - MySQL
 
 motto: "Turning ideas into reality through code."
 ```
